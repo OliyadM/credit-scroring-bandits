@@ -1,0 +1,9 @@
+Algorithm,Config,Total Reward,Pct Optimal Arm,Final Avg Reward
+Epsilon-Greedy,eps=0.01,707.56,15.9,0.84
+Epsilon-Greedy,eps=0.1,846.09,88.6,0.87
+Epsilon-Greedy,eps=0.2,826.93,83.0,0.84
+Epsilon-Greedy,eps=0.5,746.31,0.0,0.75
+UCB1,c=0.5,883.25,96.3,0.9
+UCB1,c=1.0,849.54,82.4,0.88
+UCB1,c=2.0,784.21,15.9,0.83
+Thompson Sampling,Beta prior,884.78,96.1,0.9
